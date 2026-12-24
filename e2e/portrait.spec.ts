@@ -102,7 +102,7 @@ test('opening, interactive camera, glow and discovery', async ({
   await capture('close')
   await page.getByLabel('How to explore').click()
   await page.getByText('Find a hidden note').click()
-  await expect(tooltip).toContainText('sideways glance')
+  await expect(tooltip).toContainText('LULU, one sideways glance')
   await page.getByLabel('Reset view').click()
   await expect(tooltip).toHaveCount(0)
   await page.getByText('Replay intro').click()
