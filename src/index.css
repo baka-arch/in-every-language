@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #0d0705;
+  color: #fce6c5;
+  font:
+    14px 'Noto Sans Variable',
+    sans-serif;
+  overflow: hidden;
+}
+button {
+  font: inherit;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  border-radius: 40px;
+  height: 44px;
+  padding: 0 14px;
+  transition: 0.25s;
+}
+button:hover,
+button:focus-visible {
+  background: #ffcc8120;
+  color: #fff7ed;
+}
+button svg,
+.hints svg,
+[role='tooltip'] svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.45;
+}
